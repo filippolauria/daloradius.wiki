@@ -6,4 +6,4 @@
 # Support
 Helpful resources to find help and support with daloRADIUS:
 
-* daloRADIUS Issues: https://github.com/filippolauria/daloradius/issues
+* [daloRADIUS Issues](https://github.com/filippolauria/daloradius/issues)
