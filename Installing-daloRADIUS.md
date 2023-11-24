@@ -119,7 +119,7 @@ apt --no-install-recommends install apache2 php libapache2-mod-php \
                                     mariadb-client freeradius-utils
 ```
 
-After the installation of the required packages, proceed to download the daloRADIUS package with git by executing the following commands. These commands will create a new directory named daloradius in `/var/www`:
+After the installation of the required packages, proceed to download the daloRADIUS package with git by executing the following commands. These commands will create a new directory named `daloradius` in `/var/www`:
 ```bash
 apt --no-install-recommends install git
 cd /var/www
